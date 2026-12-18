@@ -37,6 +37,7 @@ The job is to get negative variance as close to zero as possible. Then keep the 
 | 9 | [Support, hardware & accounts](docs/09-support-hardware.md) | Getting help, login recovery, hardware facts, integrations |
 | 11 | [Tap sync install (Mac mini)](sync/INSTALL-Mac-mini.md) | Beer Saver → Untappd + auto-printed menu: step-by-step setup |
 | 10 | [BeerSAVER API](docs/10-api.md) | REST API: auth, endpoints, what to build with it |
+| 12 | [Admin errors vs. real loss](docs/11-admin-vs-loss.md) | Sort setup mistakes from unrung beer; daily `admin_watch.py` check |
 
 ---
 
